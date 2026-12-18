@@ -5,16 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ae51b95c-1d95-4ce4-aaa6-4af708d0b1aa" name="更改" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/my-docs.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/.idea/docs.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
